@@ -1,6 +1,6 @@
 # 노선과 소요 시간을 활용한 항공권 가격 예측
 
-[**Colab에서 실행**](https://colab.research.google.com/github/MeoHyeok/Flight-Price-Prediction/blob/main/Flight.ipynb) · [노트북 보기](Flight.ipynb) · [데이터 다운로드](https://raw.githubusercontent.com/MeoHyeok/Flight-Price-Prediction/5d4627c8449663cf8d82169978fa10f057bbd19f/flights.zip) · [실험 결과](scores.csv)
+[**발표 영상**](https://youtu.be/JFpqkOkwBZY) · [**Colab에서 실행**](https://colab.research.google.com/github/MeoHyeok/Flight-Price-Prediction/blob/main/Flight.ipynb) · [노트북 보기](Flight.ipynb) · [데이터 다운로드](https://raw.githubusercontent.com/MeoHyeok/Flight-Price-Prediction/5d4627c8449663cf8d82169978fa10f057bbd19f/flights.zip) · [실험 결과](scores.csv)
 
 같은 3시간짜리 항공편이라도 어느 노선에서는 가장 빠른 편이고, 다른 노선에서는 1시간을 더 돌아가는 편일 수 있다. 이 차이를 변수로 만들면 처음 보는 편명의 항공권 가격을 더 잘 예측할 수 있을까?
 
