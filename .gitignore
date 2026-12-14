@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+/train.csv
+/test.csv
+/answer.csv
+/sample_submission.csv
+/Clean_Dataset.csv
